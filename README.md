@@ -3,11 +3,9 @@
   <img src="assets/ecuador-flag.png" height="30" alt="Ecuador flag">
 </p>
 
-<p><b>Electrical Engineer at <a href="https://www.stevens.edu">Stevens Institute of Technology</a></p>
-
 <a href="https://github.com/lennyyanza"><img src="https://img.shields.io/github/followers/lennyyanza?label=Follow&style=social" alt="Follow lennyyanza"></a>
 
 ### A little more about me
 
-First-Gen Ecuadorian | Electrical Engineering @ Stevens Institute of Technology <br>
+First-Gen Ecuadorian | Electrical Engineering @ <a href="https://www.stevens.edu">Stevens Institute of Technology</a><br>
 I love Basketball, Researching, and I'm always trying to better myself.
