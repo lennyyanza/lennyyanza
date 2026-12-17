@@ -7,5 +7,5 @@
 
 ### A little more about me
 
-First-Gen Ecuadorian | Electrical Engineering @ <a href="https://www.stevens.edu)">Stevens Institute of Technology</a><br>
+First-Gen Ecuadorian | Electrical Engineering @ <a href="https://www.stevens.edu">Stevens Institute of Technology</a><br>
 I love Basketball, Researching, and I'm always trying to better myself.
