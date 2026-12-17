@@ -9,5 +9,5 @@
 
 ### A little more about me
 
-First-gen, low-income student.<br>
-I love sports, hardware, and RF, and I'm always trying to learn more.
+First-Gen Ecuadorian | Electrical Engineering @ Stevens Institute of Technology <br>
+I love Basketball, Researching, and I'm always trying to better myself.
