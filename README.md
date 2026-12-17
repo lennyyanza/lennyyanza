@@ -3,7 +3,7 @@
   <img src="assets/ecuador-flag.png" height="30" alt="Ecuador flag">
 </p>
 
-<p><b>Electrical Engineer at <a href="https://www.stevens.edu">Stevens Institute of Technology</a></b> <img src="assets/stevens-tower.png" height="20" alt="Stevens"></p>
+<p><b>Electrical Engineer at <a href="https://www.stevens.edu">Stevens Institute of Technology</a></b> <img src="assets/stevens-tower.png" height="18" alt="Stevens"></p>
 
 <a href="https://github.com/lennyyanza"><img src="https://img.shields.io/github/followers/lennyyanza?label=Follow&style=social" alt="Follow lennyyanza"></a>
 
